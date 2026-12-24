@@ -53,23 +53,38 @@ för tidigt.
 ### Matematiken bakom att låta vinnarna löpa
 
 Ta en kurs som är ren slump: kontinuerlig, med start på 1 och utan drift, alltså utan dragning åt något håll. Sälj när
-den har fallit med andelen $d$ från sin topp $M$. Doobs sats om valfri stopptid leder då till en exakt lag:
+den har fallit med andelen *d* från sin topp *M*. Då följer toppen en exakt lag, för alla *x* från 1 och uppåt:
 
-```math
-P(M > x) = x^{-1/d}, \qquad E[\text{sälj}] = (1-d)\,E[M] = 1
-```
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/formulas/formel-lag-mork.svg">
+    <img src="assets/formulas/formel-lag-ljus.svg" width="560" alt="Sannolikheten att M är större än x är lika med x upphöjt till minus 1 genom d. Kurvan faller snabbt: när d är 20 procent fördubblas 1 av 32.">
+  </picture>
+</p>
 
-Ur rent brus uppstår en Paretofördelning: många små förluster, några enorma vinnare och en snittvinst på exakt noll.
+Ur rent brus uppstår en Paretofördelning: många små förluster och några enorma vinnare. Ändå säger Doobs sats om valfri
+stopptid att snittvinsten är exakt noll:
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/formulas/formel-noll-mork.svg">
+    <img src="assets/formulas/formel-noll-ljus.svg" width="560" alt="Väntevärdet av säljkursen S är lika med, parentes 1 minus d, gånger väntevärdet av M, vilket är lika med 1.">
+  </picture>
+</p>
+
 **Säljregeln ger affärerna deras form, men bara drift ger dem vinst.** Driften måste komma från aktien och dess rapport,
-och därför är det viktigast att välja rätt aktie. Övertaget är då avståndet mellan hur ofta du vinner, $p$, och hur ofta
-du måste vinna, $p_0$. Med snittvinsten $W$ och snittförlusten $L$:
+och därför är det viktigast att välja rätt aktie. Övertaget är då avståndet mellan hur ofta du vinner, *p*, och hur ofta
+du måste vinna, *p*₀, gånger snittvinsten *W* plus snittförlusten *L*:
 
-```math
-E = (p - p_0)(W + L), \qquad p_0 = \frac{L}{W + L}
-```
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/formulas/formel-overtag-mork.svg">
+    <img src="assets/formulas/formel-overtag-ljus.svg" width="560" alt="Övertaget är lika med, parentes p minus p noll, gånger, parentes W plus L. p noll är lika med L delat med W plus L. Med siffrorna från de 947 köpen blir det ungefär 2,0 procent per affär.">
+  </picture>
+</p>
 
-Här är $p$ 24,3 % och $p_0$ 17,7 %, vilket ger ungefär +2,0 % per affär. Ta bort de 14 bästa av de 947 affärerna och
-allt är borta. Ingen sats säger i förväg vilka 14 det blir, och det är ett gott skäl att inte sälja för tidigt.
+Ta bort de 14 bästa av de 947 affärerna och allt är borta. Ingen sats säger i förväg vilka 14 det blir, och det är ett
+gott skäl att inte sälja för tidigt.
 
 <details>
 <summary>Var siffrorna kommer ifrån</summary>
