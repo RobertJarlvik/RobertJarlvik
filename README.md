@@ -27,8 +27,37 @@ Koden ligger i ett privat repo. Det här är en översikt.
 **Välj rätt aktie, håll förlusten liten och låt vinnaren löpa.** Indextrenden och antalet säljsignaler är mindre
 viktiga.
 
-**Köp** på volym: minst en tredjedel av en normal dags volym under de första fem minuterna. De affärerna gav +5,1 % i
-snitt, de andra −0,2 %. Hoppa inte över en stark EP för att index är svagt, och köp inte en svag för att index är starkt.
+**Var femte EP dubblades.** Av de 2 201 EP:s som dagens mejlregler släpper igenom, från januari 2022 till december 2026,
+steg **440 minst 100 %** från gapdagens öppning till toppen. Det hände varje år:
+
+| | 2022 | 2023 | 2024 | 2025 | 2026 |
+|---|---|---|---|---|---|
+| EP:s i mejlet | 277 | 312 | 443 | 581 | 588 |
+| Steg minst 100 % | 31 | 78 | 120 | 156 | 55 |
+| – utan att först bryta gapdagens lägsta | 16 | 37 | 58 | 57 | 29 |
+
+Kurserna följs i ungefär ett år efter varje EP, så de från 2026 har haft kortare tid på sig.
+
+**Potentialen är att fånga några av dem.** Ingen fångar alla, men med skicklighet och lite tur räcker det med ett par om
+året för att göra stor skillnad. 147 av de 440 steg minst 200 %, och 72 steg minst 300 %. Några som aldrig bröt gapdagens
+lägsta innan de dubblades:
+
+| Aktie | EP | Som mest | Handelsdagar till dubbling |
+|---|---|---|---|
+| MNSO | november 2022 | +282 % | 53 |
+| CVNA | maj 2023 | +1 138 % | 23 |
+| APP | februari 2024 | +860 % | 145 |
+| PLTR | augusti 2024 | +568 % | 65 |
+| LITE | november 2025 | +423 % | 58 |
+| DELL | februari 2026 | +334 % | 59 |
+| MRVL | mars 2026 | +289 % | 34 |
+
+De är valda med facit i hand, och toppen är den högsta kursen, inte en säljkurs någon fick. De flesta köp går minus, så
+det gäller att hålla förlusterna små och inte sälja en stor vinnare för tidigt.
+
+**Köp** på volym: minst en tredjedel av en normal dags volym under de första fem minuterna. De köpen
+dubblades dubbelt så ofta som de andra. Hoppa inte över en stark EP för att index är svagt, och köp inte en svag för
+att index är starkt.
 
 **Sälj** enligt fem regler:
 
@@ -38,13 +67,8 @@ snitt, de andra −0,2 %. Hoppa inte över en stark EP för att index är svagt,
 4. Flytta inte stoppet till köpkursen för tidigt.
 5. Sälj resten första gången aktien stänger under 20-dagars medelvärde.
 
-**Räkna med detta:** ungefär var fjärde affär går plus, och ungefär var tionde når +50 %. De få stora vinnarna betalar för
-alla små förluster, så förluster på 1–4 % passar bra ihop med metoden. Det dyra misstaget är att sälja en stor vinnare
-för tidigt.
-
-**De stora vinnarna kommer varje år.** En affär av 24 minst fördubblades på vägen, och det hände varje år från 2022 till
-2026. Affärerna som nådde +50 % gav 47 % i snitt, trots att 20-dagars aldrig säljer på toppen. De visar sig ofta tidigt:
-93 % stängde över köpkursen första dagen, och tre av fyra var upp minst 10 % efter fem handelsdagar.
+**De stora vinnarna visar sig ofta tidigt.** Av köpen som nådde +50 % stängde 93 % över köpkursen första dagen, och tre av
+fyra var upp minst 10 % efter fem handelsdagar.
 
 > [!TIP]
 > Läs ett säljmejl som "titta på aktien", inte som "sälj nu". Den som säljer när två regler slår in samma dag hade sålt
@@ -62,8 +86,9 @@ den har fallit med andelen *d* från sin topp *M*. Då följer toppen en exakt l
   </picture>
 </p>
 
-Ur rent brus uppstår en Paretofördelning: många små förluster och några enorma vinnare. Ändå säger Doobs sats om valfri
-stopptid att snittvinsten är exakt noll:
+Ur rent brus uppstår en Paretofördelning: många små förluster och några enorma vinnare. Ändå är
+snittvinsten exakt noll. Det följer av Doobs sats om valfri stopptid: är kursen ren slump spelar det ingen roll när du
+säljer, för ingen säljregel kan skapa vinst ur slump:
 
 <p align="center">
   <picture>
@@ -79,20 +104,21 @@ du måste vinna, *p*₀, gånger snittvinsten *W* plus snittförlusten *L*:
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/formulas/formel-overtag-mork.svg">
-    <img src="assets/formulas/formel-overtag-ljus.svg" width="560" alt="Övertaget är lika med, parentes p minus p noll, gånger, parentes W plus L. p noll är lika med L delat med W plus L. Med siffrorna från de 947 köpen blir det ungefär 2,0 procent per affär.">
+    <img src="assets/formulas/formel-overtag-ljus.svg" width="560" alt="Övertaget är lika med, parentes p minus p noll, gånger, parentes W plus L. p noll är lika med L delat med W plus L.">
   </picture>
 </p>
 
-Ta bort de 14 bästa av de 947 affärerna och allt är borta. Ingen sats säger i förväg vilka 14 det blir, och det är ett
-gott skäl att inte sälja för tidigt.
+De stora vinnarna är många, men säljregeln avgör hur många du får behålla. Av de 947 köpen slutade 9 på minst +100 % med
+sälj under 20-dagars, men 63 när bara stoppet fick sälja före +100 %.
 
 <details>
 <summary>Var siffrorna kommer ifrån</summary>
 
-947 simulerade köp vid de första fem minuternas högsta, januari 2022 till december 2026, med stoppet vid dagens lägsta och
-sälj under 20-dagars medelvärde, före courtage och sämre avslut än beräknat. Snittet är +2,0 % per affär, med ett
-95-procentigt intervall från +0,6 till +3,6 %. Resultatet för volymen höll alla fem åren. 20-dagars är mindre säkert:
-50-dagars gick ungefär lika bra. Lagen om toppen är en modell av en trailing-stopp, inte av exakt de här reglerna.
+947 simulerade köp vid de första fem minuternas högsta, januari 2022 till december 2026, med stoppet vid dagens lägsta,
+före courtage och sämre avslut än beräknat. 396 av dem hade volymen. Aktien säljs
+alltid första dagen om den stänger under köpkursen, och utan 20-dagars hålls den i högst 250 handelsdagar.
+Resultatet för volymen höll alla fem åren. 20-dagars är mindre säkert: 50-dagars gick ungefär lika bra. Lagen om toppen är
+en modell av en trailing-stopp, inte av exakt de här reglerna.
 Siffrorna beskriver historien och är inte investeringsråd.
 
 </details>
